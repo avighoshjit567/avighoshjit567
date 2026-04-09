@@ -36,27 +36,6 @@
 
 ---
 
-## Selected projects
-
-### Server Management System (Vue + Laravel + TypeScript)
-A full-stack system built with a modern frontend and Laravel backend.
-
-- Repo: https://github.com/avighoshjit567/server-management-system
-- Stack: Vue • TypeScript • PHP (Laravel)
-
-### xCloud
-- Repo: https://github.com/avighoshjit567/xCloud
-
-### Emoji Sentiment Analyzer
-- Repo: https://github.com/avighoshjit567/emoji-sentiment-analyzer
-
-### Job Web App
-- Repo: https://github.com/avighoshjit567/job-web-app
-
-> Tip: Pin these repositories on your profile (Customize profile → “Pinned”) so they show up nicely.
-
----
-
 ## What I’m focusing on right now
 - Building more production-ready full-stack apps
 - Improving testing + CI pipelines
